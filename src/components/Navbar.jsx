@@ -20,7 +20,7 @@ const Navbar = () => {
     <div className="navbar py-7 flex items-center justify-between">
       <div className="logo">
         <h1 className="text-3xl font-bold bg-white text-black p-1 md:bg-transparent
-        md:text-white">Portofolio</h1>
+        md:text-white rounded-md">Portofolio</h1>
       </div>
       <ul
   className={`menu flex items-center sm:gap-10 gap-4 md:static fixed top-0 left-1/2 -translate-x-1/2 md:-translate-x-0 md:opacity-100
