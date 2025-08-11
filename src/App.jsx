@@ -8,7 +8,7 @@ function App() {
       <div className="animate__animated animate__fadeInUp animate__delay-3s"> 
         <div className="flex items-center gap-3 mb-6 bg-zinc-800 w-fit p-4 rounded-2xl">
         <img src={DataImage.HeroImage} alt="Hero Image" className="w-10 rounded-md  bg-violet-950 rounded-b-full rounded-t-full" loading="lazy"/>
-        <q>"Code is like humor. When you have to explain it, it’s bad."</q>
+        <q>neng dinoy❤️</q>
         </div>
         <h1 className="text-5xl/tight font-bold mb-6">Hi, Saya Mochammad Fathan Fadillah</h1>
         <p className="text-base/loose mb-6 opacity-50">Dynamic Information Systems graduate with proven expertise in PHP (Laravel) web
